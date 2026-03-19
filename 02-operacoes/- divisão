@@ -1,0 +1,21 @@
+int numero1, numero2;
+
+        Console.WriteLine("====================");
+        Console.WriteLine("      DIVISÃO:      ");
+        Console.WriteLine("====================");
+
+
+        Console.WriteLine("Digite o Primeiro numero:");
+            numero1 = int.Parse(Console.ReadLine());
+        Console.WriteLine("Digite o Segundo numero:");
+            numero2 = int.Parse(Console.ReadLine());
+
+        if (numero2 != 0)
+        {
+           double divisao = (double)numero1 / numero2;
+            Console.WriteLine("Divisão: " + divisao);
+        }
+        else
+        {
+        Console.WriteLine("Não é possivel dividir por zero ");
+        }

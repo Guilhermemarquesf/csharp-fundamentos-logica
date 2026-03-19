@@ -1,0 +1,15 @@
+int numero1, numero2;
+
+        Console.WriteLine("====================");
+        Console.WriteLine("    MULTIPLICAÇÃO:  ");
+        Console.WriteLine("====================");
+
+
+        Console.WriteLine("Digite o Primeiro numero:");
+            numero1 = int.Parse(Console.ReadLine());
+        Console.WriteLine("Digite o Segundo numero:");
+            numero2 = int.Parse(Console.ReadLine());
+
+        int multiplicaçao = numero1 * numero2;
+
+        Console.WriteLine("A multiplicação é: " + multiplicaçao);
